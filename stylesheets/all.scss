@@ -1,19 +1,7 @@
 @import "../node_modules/bootstrap/scss/functions";
-@import "../node_modules/bootstrap/scss/variables";
-@import "../node_modules/bootstrap/scss/variables-dark";
+@import "helpers/variables";
 @import "../node_modules/bootstrap/scss/maps";
 @import "../node_modules/bootstrap/scss/mixins";
-
-$primary: #ba38e2;
-$secondary: #71ddff;
-$success: #00ffb9;
-$danger: #ff4d4d;
-$enable-negative-margins: true;
-$position-values: (
-  0: 0,
-  50: 50%,
-  100: 100%,
-  auto: auto,
-) !default;
-
+@import "helpers/utilities";
+@import "helpers/custom";
 @import "../node_modules/bootstrap/scss/bootstrap";
